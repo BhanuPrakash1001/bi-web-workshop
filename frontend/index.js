@@ -1,10 +1,12 @@
 const users=[
     {
+    "id":1,
     "name":"John Doe",
     "gender":"Male",
     "image":"john.png"
 },
 {
+    "id":2,
     "name":"Jane Doe",
     "gender":"Female",
     "image":"jane.png"

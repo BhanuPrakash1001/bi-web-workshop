@@ -6,10 +6,12 @@
     border-color:rgb(145, 140, 140);
     text-align: center;
     width:400px;
+    margin-top:100px;
     margin-left: auto;
     margin-right: auto;
     overflow:hidden;
     background-color: white;
+    box-shadow: 0px 4px 4px rgba(71, 67, 67, 0.25);
 }
 #card img {
     width: 100%;
@@ -19,7 +21,10 @@
     border-width:1px;
     border-radius: 10px;
 }
-
+#card:hover{
+    box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.25);
+    scale:100px;
+}
 #card button{
     border:none;
     background-color: rgb(200, 214, 254);
@@ -40,6 +45,28 @@
     transform: translateY(2px);
 }
 body{
+    margin: 0;
     background-color: rgb(235, 237, 245);
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: tohama;
+}
+#navbar{
+    border:none;
+    padding:20px;
+    text-align:center;
+    background-color: rgb(64, 71, 92);
+    box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.25);
+}
+#navbar a{
+    color:white;
+    margin-right:30px;
+    text-decoration:none;
+        
+}
+#navbar a:hover{
+        color: rgb(0, 0, 0);
+        transform: scale(1.1);
+        background-color: whitesmoke;
+        width: 100px;
+        padding: 5px;
+        border-radius: 5px;
 }
